@@ -332,7 +332,7 @@ def payout(result):
 login_register()
 money()
 
-if guest_answer == "y" or login_status == "successful":
+if (guest_answer == "y") or (login_status == "successful"):
 
     if bet_player():
         game_result = cards()
