@@ -28,7 +28,7 @@ def create_password():
     password = input("password: ")
 
     while True:
-        if len(password) > 4:
+        if len(password) > 8:
             print("too long")
             password = input("password: ")
         else:
@@ -40,7 +40,7 @@ def create_password():
         print("doesn't match")
         password = input("reenter password: ")
 
-        while len(password) > 4:
+        while len(password) > 8:
             print("too long")
             password = input("reenter password: ")
 
@@ -301,5 +301,4 @@ if (guest_answer != "") or ((guest_answer == "") and (login_status == "successfu
 with open("userlist.txt", "r") as file:
     print(file.readlines())
 
- #hallo 
- #ja hat funktioniert
+ 
