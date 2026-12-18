@@ -352,9 +352,9 @@ if (guest_answer == "y") or (login_status == "successful"):
         game_result = cards()
         payout(game_result)
 
-        answer = input("Noch eine Runde spielen? [ylo/n]: ").lower()
+        answer = input("Wanna play again? [y/n]: ").lower()
 
         if answer != "y":
             break
 
-    print("Spiel beendet. Danke fürs Spielen!")
+    print("Thank you for playing.")
