@@ -26,9 +26,13 @@ def create_password():
 
     password = input("password: ")
 
-    while len(password) > 4 or len(password) == 0:
-        print("Password must have 1-4 characters!")
+
+    
+
+    while len(password) > 8 or len(password) == 0:
+        print("Password must have 1-8 characters!")
         password = input("reenter password: ")
+
 
     password1 = input("confirm password: ")
 
@@ -36,8 +40,10 @@ def create_password():
         print("doesn't match")
         password = input("reenter password: ")
 
+        
         while len(password) > 4 or len(password) == 0:
             print("Password must have 1-4 characters!")
+
             password = input("reenter password: ")
 
         password1 = input("confirm password: ")
@@ -329,14 +335,26 @@ def payout(result):
 
 # MAIN PROGRAM
 
+
+# MAIN PROGRAM
+
 login_register()
 money()
 
+
 if (guest_answer == "y") or (login_status == "successful"):
 
-    if bet_player():
+    while True:
+        if not bet_player():
+            break
+
+
         game_result = cards()
         payout(game_result)
 
-with open("userlist.txt", "r") as file:
-    print(file.readlines())
+        answer = input("Noch eine Runde spielen? [ylo/n]: ").lower()
+
+        if answer != "y":
+            break
+
+    print("Spiel beendet. Danke fürs Spielen!")
